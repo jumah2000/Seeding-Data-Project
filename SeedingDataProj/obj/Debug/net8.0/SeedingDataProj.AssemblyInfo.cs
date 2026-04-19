@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SeedingDataProj")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+49073b15d437a240502fd9ae213cc2b0c99602e3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c4a79605ab1a0031dfe378b3fe7ebd0329ff43d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("SeedingDataProj")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SeedingDataProj")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
